@@ -1,0 +1,1 @@
+The Anki Vector Python SDK is a python interface that allows communication with the Anki Vector Robots.
