@@ -16,3 +16,9 @@ To lower printing times and material consumption the ramp was broken into 2 part
 ## Forklift
 The custom Forklift was designed to pick up large objects which are too big for vector to hold in his little hands (they tend to tip out of the hands). They are designed with cutouts that fit Vectors hands, and it is specifically long enough to accommodate the previously discussed Ramp.
 
+## Onshape Links
+* Custom Cube https://cad.onshape.com/documents/3347937df12b734017fa40bc/w/e4e70452faab5b0228b0f6b4/e/5eaf104994dace5c27bf4076
+* Lighter Cube https://cad.onshape.com/documents/3347937df12b734017fa40bc/w/e4e70452faab5b0228b0f6b4/e/5eaf104994dace5c27bf4076
+* Ramp https://cad.onshape.com/documents/a9ec74c7a9c2a62ab25ce3aa/w/f52d2a5dd6357cab09d5ac14/e/4ae69f185ee8f51adfc8bea2
+* Forklift https://cad.onshape.com/documents/e98ef161c51f41c1fd0ca292/w/228e54fa3720ccab943b4c27/e/7813334f5017ede5c33fe909
+
