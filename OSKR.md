@@ -21,7 +21,7 @@ This step is very important and should never be skipped. A test upgrade will att
 
 If you attempt to do the OSKR recovery mode reflashing and something goes wrong the robot will not function and will not be salvageable. This is because you will have corrupted the recovery mode firmware, and so the robot will have nowhere to boot into and will cease to start up. That is why doing a test upgrade is so crucial.
 
-* Step 3: Installing the Unlock Image
+**Step 3:** Installing the Unlock Image
 It seems a little ambiguous so I’ll state the main steps here:
 * Update to latest.ota (the production one for test upgrade)
 * Unlock with your custom OSKR image received from DDL
