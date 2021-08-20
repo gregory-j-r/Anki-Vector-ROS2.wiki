@@ -1,4 +1,3 @@
-# The Anki Vector Python SDK is a python interface that allows communication with the Anki Vector Robots.
 The Anki Vector Python SDK is a python interface that allows for communication and control of the Anki Vector Robot. It is the main tool used when writing software to control Vector, and has many built in functions that are very helpful. In this section I will go through how to set up the SDK, the useful tools the SDK has to offer, and it’s limitations.
 
 ## Installation Instructions
